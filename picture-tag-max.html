@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Picture Tag</h1>
+    <picture>
+      
+      <!-- 0px - 300px -->
+      <source
+        media="(max-width: 300px)"
+        srcset="./image/dragonball-z-300.jpg"
+      />
+      
+      <!-- 301px - 500px -->
+      <source
+        media="(max-width: 500px)"
+        srcset="./image/dragonball-z-500.jpg"
+      />
+      <!-- 501px - 1000px -->
+      <source
+        media="(max-width: 1000px)"
+        srcset="./image/dragonball-z-1000.jpg"
+      />
+    <!-- 1001px - 2000px -->
+       <source
+        media="(max-width: 2000px)"
+        srcset="./image/dragonball-z-2000.jpg"
+      />
+      <img src="./image/dragonball-z.jpg" alt="" width="100%" />
+    </picture>
+</body>
+</html>
